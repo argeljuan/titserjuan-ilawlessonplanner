@@ -1,0 +1,62 @@
+{
+  "id": "./",
+  "name": "GuroTech ILAW AI Lesson Planner — Titser Juan Educational Innovation Series",
+  "short_name": "GuroTech ILAW",
+  "description": "AI Lesson Plan & Slides Generator guided by DepEd Order No. 016, s. 2026 (ILAW) and DO No. 003, s. 2026. Titser Juan Educational Innovation Series.",
+  "lang": "en-PH",
+  "dir": "ltr",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "display_override": [
+    "standalone",
+    "minimal-ui"
+  ],
+  "orientation": "any",
+  "background_color": "#F1F5F9",
+  "theme_color": "#0038A8",
+  "categories": [
+    "education",
+    "productivity"
+  ],
+  "prefer_related_applications": false,
+  "icons": [
+    {
+      "src": "icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "icons/icon-512-maskable.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    },
+    {
+      "src": "icons/icon-180.png",
+      "sizes": "180x180",
+      "type": "image/png",
+      "purpose": "any"
+    }
+  ],
+  "shortcuts": [
+    {
+      "name": "Open ILAW Planner",
+      "short_name": "Planner",
+      "url": "./",
+      "icons": [
+        {
+          "src": "icons/icon-192.png",
+          "sizes": "192x192"
+        }
+      ]
+    }
+  ]
+}
